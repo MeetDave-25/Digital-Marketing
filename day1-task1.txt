@@ -1,0 +1,64 @@
+Generative AI for Marketing and Tool Setup :- 
+
+AI-Assisted Digital Marketing Internship
+
+- Introduction
+
+During this internship task, I learned how Generative AI is changing digital marketing. Generative AI is a technology that can create text, images, videos and other content based on user instructions. I explored tools such as ChatGPT, AI image generators and Canva to understand how brands can use AI in their marketing activities.
+
+1. How Brands Use Generative AI in Marketing
+
+Brands use Generative AI to save time, improve creativity and create engaging content for their audiences. Some common uses are:
+
+- Content Creation: Writing social media captions, blogs, product descriptions and promotional emails using ChatGPT.
+
+- Image Generation: Creating product advertisements, posters and creative visuals using AI image tools.
+
+- Graphic Designing: Using Canva to design Instagram posts, banners and marketing materials.
+
+- Personalized Marketing: Creating different promotional messages for different audiences.
+
+- Campaign Planning: Generating marketing ideas and planning advertising campaigns.
+
+2. Three Real Campaign Examples
+
+Example 1 – Coca-Cola: Create Real Magic (2023)
+
+Coca-Cola used GPT-4 and DALL-E to allow digital artists and consumers to create original artwork using its famous brand elements. Selected artwork could be featured on digital billboards in Times Square and Piccadilly Circus. 
+
+
+Example 2 – Heinz: AI Ketchup (2022)
+
+Heinz used DALL-E 2 to generate images based on the prompt "ketchup". Many generated images resembled Heinz ketchup bottles and branding. This campaign showed how AI could demonstrate strong brand recognition through creative advertising. 
+
+
+Example 3 – Cadbury: Shah Rukh Khan-My-Ad (2021)
+
+Cadbury used AI technology to create personalized advertisements featuring Shah Rukh Khan promoting local shops. Different shop names could be included in the advertisements, helping small businesses promote themselves. 
+
+
+3. Basic Copyright Rules When Using AI Content
+
+While using AI tools for marketing, I learned that we should follow some important rules:
+
+- Never copy copyrighted images, music, logos or designs without proper permission.
+- Check the commercial-use terms and licensing conditions of AI tools.
+- Avoid using another person's face, voice or identity without proper consent.
+- Do not assume that every AI-generated output is automatically copyright-free.
+- Review AI-generated content before publishing it.
+
+Human creative contribution can matter when determining copyright protection. For example, the US Copyright Office explains that simply entering a prompt does not automatically establish human authorship. 
+
+
+
+4. Telling People When Content Is AI-Made
+
+I also learned that transparency is important when using AI in advertising. Brands should not mislead customers by presenting realistic AI-generated people, events or visuals as genuine.
+
+In India, ASCI guidelines address the labelling of certain synthetic content in advertisements, particularly content that could be mistaken for real people or events. Brands should provide appropriate disclosure when required and avoid misleading their audiences. 
+Self-Regulation in Advertising
+
+
+Conclusion
+
+Through this task, I understood that Generative AI is a useful tool for modern digital marketing. It helps brands create content, design advertisements and connect with customers more effectively. However, AI should be used responsibly, with human creativity, copyright awareness and transparency. I believe learning these tools will help me develop practical digital marketing skills.
