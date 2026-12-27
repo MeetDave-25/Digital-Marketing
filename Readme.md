@@ -81,9 +81,10 @@ A one-page brand brief for UrbanThread, the same fictional brand used in Task 02
 |---|---|---|---|
 | Voice line | "Not here to fit in. Here to stand out." | "Big fit. Zero guesswork." | Too close to Bonkers Corner's wording |
 | Persona | "College student / early-career" | Aarav, 20, ₹1,000 a month | Too general to guide a real decision |
+| Buying | Finds styles on social platforms | Buys when needed, with family | My own experience as a shopper |
 | Grey | `#777777`, contrast 4.0:1 | `#5F5F5F`, contrast 5.8:1 | Small text needs at least 4.5:1 (WCAG AA) |
 
-**Note:** The persona, his budget and UrbanThread's price range are assumptions, not customer research. AI was used for brainstorming, drafting and layout.
+**Note:** The persona, his budget and UrbanThread's price range are assumptions, not customer research. AI was used for brainstorming, drafting and layout. I checked the sources and edited the persona.
 
 ## Tools Used
 
