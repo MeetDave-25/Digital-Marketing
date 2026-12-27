@@ -8,6 +8,14 @@
 
 This repository contains my practical work and learning from the AI-Assisted Digital Marketing Internship. It demonstrates how Generative AI tools and prompt engineering can support real-world digital marketing activities.
 
+## Tasks
+
+| Task | Topic | Submission |
+|---|---|---|
+| 01 | Generative AI for Marketing and Tool Setup | [Report (PDF)](Task1/day1-task1.pdf) |
+| 02 | Prompt Engineering Basics | [Prompt log (DOCX)](Task2/Prompt_Engineering_Basics_Final_Prompt_Log.docx) and [screenshots](Task2/ScreenShots) |
+| 03 | Brand Brief and Audience Persona | [Brand brief (PDF)](Task3/UrbanThread_Brand_Brief_Task_03_Final%20%281%29.pdf) |
+
 ## Task 01 – Generative AI for Marketing and Tool Setup
 
 In this task, I explored how Generative AI is used in digital marketing.
@@ -52,10 +60,36 @@ Each exercise includes:
 
 **Practice Brand:** UrbanThread – a fictional streetwear brand selling oversized T-shirts.
 
+## Task 03 – Brand Brief and Audience Persona
+
+A one-page brand brief for UrbanThread, the same fictional brand used in Task 02.
+
+**Submission:** [UrbanThread brand brief (PDF)](Task3/UrbanThread_Brand_Brief_Task_03_Final%20%281%29.pdf)
+
+| Section | Summary |
+|---|---|
+| Brand foundation | Original-print, unisex oversized T-shirts for ages 18–24 in India |
+| Audience persona | Aarav, 20, "The Urban Explorer", a college student in Ahmedabad |
+| Brand voice | Bold, friendly and clear |
+| Colours | Jet Black `#171717`, Off White `#F5F3EF`, Concrete `#5F5F5F`, Electric Lime `#B6FF35` |
+| Fonts | Montserrat ExtraBold for headlines, Inter for body text |
+| Competitors | Bewakoof, The Souled Store and Bonkers Corner, with linked price sources |
+
+### Before and After
+
+| Point | First draft | Final | Why it changed |
+|---|---|---|---|
+| Voice line | "Not here to fit in. Here to stand out." | "Big fit. Zero guesswork." | Too close to Bonkers Corner's wording |
+| Persona | "College student / early-career" | Aarav, 20, ₹1,000 a month | Too general to guide a real decision |
+| Grey | `#777777`, contrast 4.0:1 | `#5F5F5F`, contrast 5.8:1 | Small text needs at least 4.5:1 (WCAG AA) |
+
+**Note:** The persona, his budget and UrbanThread's price range are assumptions, not customer research. AI was used for brainstorming, drafting and layout.
+
 ## Tools Used
 
 - ChatGPT – Prompt development and content generation.
 - AI Image Generator – Marketing visual exploration.
+- Claude – Drafting, competitor research and layout for the Task 03 brand brief.
 - Canva – Graphic design and marketing creatives.
 - GitHub – Project documentation and version control.
 
@@ -66,7 +100,8 @@ Through these assignments, I learned:
 2. How to structure effective prompts.
 3. How to create different types of marketing content.
 4. How to compare weak and improved AI outputs.
-5. Why human review, copyright awareness and responsible AI use matter.
+5. How to define a brand through its persona, voice, visual identity and competitors.
+6. Why human review, copyright awareness and responsible AI use matter.
 
 ## Conclusion
 
