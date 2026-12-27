@@ -14,7 +14,7 @@ This repository contains my practical work and learning from the AI-Assisted Dig
 |---|---|---|
 | 01 | Generative AI for Marketing and Tool Setup | [Report (PDF)](Task1/day1-task1.pdf) |
 | 02 | Prompt Engineering Basics | [Prompt log (DOCX)](Task2/Prompt_Engineering_Basics_Final_Prompt_Log.docx) and [screenshots](Task2/ScreenShots) |
-| 03 | Brand Brief and Audience Persona | [Brand brief (PDF)](Task3/UrbanThread_Brand_Brief_Task_03_Final%20%281%29.pdf) |
+| 03 | Brand Brief and Audience Persona | [Brand brief (PDF)](Task3/UrbanThread_Brand_Brief_Task_03_Final.pdf) |
 
 ## Task 01 – Generative AI for Marketing and Tool Setup
 
@@ -64,7 +64,7 @@ Each exercise includes:
 
 A one-page brand brief for UrbanThread, the same fictional brand used in Task 02.
 
-**Submission:** [UrbanThread brand brief (PDF)](Task3/UrbanThread_Brand_Brief_Task_03_Final%20%281%29.pdf)
+**Submission:** [UrbanThread brand brief (PDF)](Task3/UrbanThread_Brand_Brief_Task_03_Final.pdf)
 
 | Section | Summary |
 |---|---|
